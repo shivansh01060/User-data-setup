@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome</title>
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+
+  <body
+    class="bg-zinc-900 text-white flex items-center justify-center min-h-screen"
+  >
+    <div
+      class="text-center space-y-6 border border-zinc-700 shadow-xl shadow-black/40 p-10 rounded-2xl bg-zinc-800/50 max-w-xl mx-auto"
+    >
+      <h1 class="text-4xl font-bold">Welcome to User Manager</h1>
+
+      <p class="text-gray-300">
+        This CRUD system lets you create, read, update, and delete user records.
+        Choose an option below to begin.
+      </p>
+
+      <!-- Buttons -->
+      <div class="flex gap-4 justify-center mt-6">
+        <a
+          href="/read"
+          class="px-6 py-3 bg-blue-600 hover:bg-blue-700 rounded-lg text-lg font-medium transition"
+        >
+          Enter Dashboard
+        </a>
+
+        <a
+          href="/create"
+          class="px-6 py-3 bg-green-600 hover:bg-green-700 rounded-lg text-lg font-medium transition"
+        >
+          Create User
+        </a>
+      </div>
+    </div>
+  </body>
+</html>
